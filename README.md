@@ -117,7 +117,7 @@ hydra -l testuser -P wordlist.txt ssh://192.168.56.20 -t 4
 
 Modification du fichier `/etc/ssh/sshd_config`, détectée par le module de surveillance d'intégrité (File Integrity Monitoring) de Wazuh.
 
-![Alerte FIM](screenshots/03-attaques/03-05-wazuh-fim-alerte.png.jpg)
+![Alerte FIM](screenshots/03-attaques/03-05-wazuh-fim-alerte.png)
 
 ---
 
