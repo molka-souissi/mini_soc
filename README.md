@@ -69,23 +69,23 @@ Installation de Wazuh (manager, indexer, dashboard), TheHive et Cortex via Docke
 
 **Captures**
 
-![Agent Wazuh actif](screenshots/02-environnement/02-01-wazuh-agent-active.png)
+![Agent Wazuh actif](screenshots/02-environnement/02-01-wazuh-agent-active.png.jpg)
 
-![Détail de l'agent](screenshots/02-environnement/02-02-wazuh-agent-details.png)
+![Détail de l'agent](screenshots/02-environnement/02-02-wazuh-agent-details.png.jpg)
 
-![Configuration réseau du SOC](screenshots/02-environnement/02-03-soc-ip.png)
+![Configuration réseau du SOC](screenshots/02-environnement/02-03-soc-ip.png.jpg)
 
-![Configuration réseau de la victime](screenshots/02-environnement/02-04-victime-ip.png)
+![Configuration réseau de la victime](screenshots/02-environnement/02-04-victime-ip.png.jpg)
 
-![Conteneurs Docker actifs](screenshots/02-environnement/02-05-soc-docker-ps.png)
+![Conteneurs Docker actifs](screenshots/02-environnement/02-05-soc-docker-ps.png.jpg)
 
-![Dashboard Wazuh](screenshots/02-environnement/02-09-wazuh-dashboard.png)
+![Dashboard Wazuh](screenshots/02-environnement/02-09-wazuh-dashboard.png.jpg)
 
-![Page de connexion TheHive](screenshots/02-environnement/02-10-thehive-login.png)
+![Page de connexion TheHive](screenshots/02-environnement/02-10-thehive-login.png.jpg)
 
-![Page de connexion Cortex](screenshots/02-environnement/02-11-cortex-login.png)
+![Page de connexion Cortex](screenshots/02-environnement/02-11-cortex-login.png.jpg)
 
-![Configuration réseau de Kali](screenshots/02-environnement/02-12-kali-ip.png)
+![Configuration réseau de Kali](screenshots/02-environnement/02-12-kali-ip.png.jpg)
 
 ---
 
@@ -99,7 +99,7 @@ Trois scénarios d'attaque exécutés depuis Kali contre la machine victime, et 
 nmap -sS -sV -p- 192.168.56.20
 ```
 
-![Résultat du scan Nmap](screenshots/03-attaques/03-01-nmap-scan.png)
+![Résultat du scan Nmap](screenshots/03-attaques/03-01-nmap-scan.png.jpg)
 
 ### Brute force SSH (Hydra)
 
@@ -107,17 +107,17 @@ nmap -sS -sV -p- 192.168.56.20
 hydra -l testuser -P wordlist.txt ssh://192.168.56.20 -t 4
 ```
 
-![Résultat de l'attaque Hydra](screenshots/03-attaques/03-02-hydra-bruteforce.png)
+![Résultat de l'attaque Hydra](screenshots/03-attaques/03-02-hydra-bruteforce.png.jpg)
 
-![Tableau de bord Wazuh — brute force](screenshots/03-attaques/03-03-wazuh-dashboard-bruteforce.png)
+![Tableau de bord Wazuh — brute force](screenshots/03-attaques/03-03-wazuh-dashboard-bruteforce.png.jpg)
 
-![Détail des alertes de brute force](screenshots/03-attaques/03-04-wazuh-alertes-detail.png)
+![Détail des alertes de brute force](screenshots/03-attaques/03-04-wazuh-alertes-detail.png.jpg)
 
 ### Modification de fichier critique (FIM)
 
 Modification du fichier `/etc/ssh/sshd_config`, détectée par le module de surveillance d'intégrité (File Integrity Monitoring) de Wazuh.
 
-![Alerte FIM](screenshots/03-attaques/03-05-wazuh-fim-alerte.png)
+![Alerte FIM](screenshots/03-attaques/03-05-wazuh-fim-alerte.png.jpg)
 
 ---
 
@@ -135,15 +135,15 @@ Création de règles sur mesure dans `local_rules.xml`, avec mapping explicite v
 
 **Captures**
 
-![Contenu du fichier local_rules.xml](screenshots/04-regles/04-01-local-rules-xml.png)
+![Contenu du fichier local_rules.xml](screenshots/04-regles/04-01-local-rules-xml.png.jpg)
 
-![Règle 100011 déclenchée](screenshots/04-regles/04-02-regle-100011-fim-critique.png)
+![Règle 100011 déclenchée](screenshots/04-regles/04-02-regle-100011-fim-critique.png.jpg)
 
-![Détail MITRE de la règle 100010](screenshots/04-regles/04-05-regle-100010-mitre-detail.png)
+![Détail MITRE de la règle 100010](screenshots/04-regles/04-05-regle-100010-mitre-detail.png.jpg)
 
-![Détail MITRE de la règle 100011](screenshots/04-regles/04-06-regle-100011-mitre-detail.png)
+![Détail MITRE de la règle 100011](screenshots/04-regles/04-06-regle-100011-mitre-detail.png.jpg)
 
-![Règles 100010 et 100011 confirmées](screenshots/04-regles/04-04-regles-100010-100011-confirmees.png)
+![Règles 100010 et 100011 confirmées](screenshots/04-regles/04-04-regles-100010-100011-confirmees.png.jpg)
 
 ---
 
