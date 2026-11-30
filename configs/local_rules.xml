@@ -1,0 +1,39 @@
+<!-- Local rules - Projet Mini-SOC -->
+<!-- Règles personnalisées avec mapping MITRE ATT&CK -->
+
+<group name="local,syslog,sshd,attack,">
+
+  <!-- Règle 1 : Brute force SSH renforcé (T1110) -->
+  <rule id="100010" level="12">
+    <if_matched_sid>5763</if_matched_sid>
+    <description>Brute force SSH confirmé sur $(dstuser) depuis $(srcip) - Incident à traiter</description>
+    <mitre>
+      <id>T1110</id>
+    </mitre>
+    <group>brute_force,attack,</group>
+  </rule>
+
+  <!-- Règle 2 : Modification critique de sshd_config (T1562.004) -->
+  <rule id="100011" level="12">
+    <if_sid>550</if_sid>
+    <field name="file">/etc/ssh/sshd_config</field>
+    <description>Modification critique du fichier de configuration SSH : $(file)</description>
+    <mitre>
+      <id>T1562.004</id>
+    </mitre>
+    <group>syscheck,attack,</group>
+  </rule>
+
+    <!-- Règle 3 : Détection de scan de ports via iptables (T1046) -->
+  <rule id="100012" level="8">
+    <if_sid>4000</if_sid>
+    <match>IN=enp0s8</match>
+    <description>Scan de ports détecté depuis $(srcip)</description>
+    <mitre>
+      <id>T1046</id>
+    </mitre>
+    <group>recon,attack,</group>
+  </rule>
+
+</group>
+
